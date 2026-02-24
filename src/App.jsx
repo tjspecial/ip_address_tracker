@@ -49,6 +49,10 @@ function App() {
       <main className="container">
         <section className="header-section">
           <div className="header-input">
+            <picture>
+              <source media="(max-width: 1024px)" srcSet="./images/pattern-bg-desktop.png" />
+              <img src="./images/pattern-bg-mobile.png" alt="Background image" />
+            </picture>
             <h1>IP Address Tracker</h1>
             <form 
               onSubmit={handleSubmit}

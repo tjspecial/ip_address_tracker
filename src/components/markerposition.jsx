@@ -1,5 +1,6 @@
 import React, {useEffect, useMemo} from 'react'
 import {Marker, Popup, useMap} from 'react-leaflet'
+import icon from "./icon.jsx"
 
 export default function Markerposition({address}) {
     
@@ -16,7 +17,7 @@ export default function Markerposition({address}) {
     
     return (
         <>
-            <Marker position={position}>
+            <Marker icon={icon} position={position}>
                 <Popup>
                     <span>A pretty CSS3 popup. <br /> Easily customizable.</span>
                 </Popup>
